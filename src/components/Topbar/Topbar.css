@@ -1,0 +1,92 @@
+.topbar {
+  padding: 24px 40px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.topbar__menu {
+  display: none;
+  border: none;
+  background: var(--card);
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  color: var(--primary);
+  font-size: 1.4rem;
+}
+
+.topbar__search {
+  width: 360px;
+  background: var(--card);
+  border-radius: 16px;
+  padding: 0 16px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.topbar__search input {
+  width: 100%;
+  height: 48px;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+.topbar__user {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.topbar__notification {
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--primary);
+}
+
+.topbar__user strong {
+  display: block;
+}
+
+.topbar__user span {
+  color: var(--gray);
+  font-size: 0.8rem;
+}
+
+.topbar__theme {
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--primary);
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .topbar {
+    padding: 20px 24px 0;
+  }
+
+  .topbar__menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .topbar__search {
+    flex: 1;
+    width: auto;
+  }
+
+  .topbar__user {
+    display: none;
+  }
+}

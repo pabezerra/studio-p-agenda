@@ -1,0 +1,87 @@
+:root {
+  --primary: #c86b7a;
+  --primary-dark: #a74d5d;
+  --background: #f5f6fa;
+  --card: #ffffff;
+  --text: #1e1e1e;
+  --gray: #707070;
+  --border: #ececf1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+.app-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.app-main {
+  flex: 1;
+  min-width: 0;
+}
+
+body[data-theme="dark"] {
+  --background: #111827;
+  --card: #1f2937;
+  --text: #f9fafb;
+  --gray: #d1d5db;
+  --border: #374151;
+}
+
+body[data-theme="dark"] .card,
+body[data-theme="dark"] .client-card,
+body[data-theme="dark"] .service-card,
+body[data-theme="dark"] .appointment-card,
+body[data-theme="dark"] .table-row,
+body[data-theme="dark"] .appointments-summary div,
+body[data-theme="dark"] .schedule-grid__cell,
+body[data-theme="dark"] .schedule-grid__time {
+  background: #273244;
+}
+
+body[data-theme="dark"] input,
+body[data-theme="dark"] select {
+  background: #111827;
+  color: var(--text);
+  border-color: var(--border);
+}
+
+@media (max-width: 768px) {
+  .app-layout {
+    display: block;
+  }
+}
